@@ -1,0 +1,34 @@
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card shadow">
+      <div class="card-header bg-primary text-white">
+        <h3 class="mb-0">Új hangszer felvétele</h3>
+      </div>
+      <div class="card-body">
+        <form (ngSubmit)="mentes()">
+          <div class="mb-3">
+            <label class="form-label">Hangszer neve</label>
+            <input type="text" class="form-control" [(ngModel)]="hangszer.nev" name="nev" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Típus</label>
+            <input type="text" class="form-control" [(ngModel)]="hangszer.tipus" name="tipus" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Cikkszám</label>
+            <input type="text" class="form-control" [(ngModel)]="hangszer.cikkszam" name="cikkszam" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Ár (Ft)</label>
+            <input type="number" class="form-control" [(ngModel)]="hangszer.ar" name="ar" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Kategória</label>
+            <input type="text" class="form-control" [(ngModel)]="hangszer.kategoria" name="kategoria" required>
+          </div>
+          <button type="submit" class="btn btn-success w-100">Mentés és küldés</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
